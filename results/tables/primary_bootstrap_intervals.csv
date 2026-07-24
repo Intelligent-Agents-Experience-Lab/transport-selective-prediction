@@ -1,0 +1,116 @@
+target_cohort,setting,calibration,policy_kind,policy_target,metric,estimate,ci_lower,ci_upper,bootstrap_repetitions,paired_draws_across_methods,cohort_weighting
+cleveland,paired_difference,paired_difference,paired_difference,,coverage_minus_nonselective_risk,-0.08215848610086236,-0.10581587094171825,-0.05901142426863102,2000,True,target-specific
+cleveland,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_aurc,0.0002551108886828849,-0.0009514092062759015,0.0013455173507242507,2000,True,target-specific
+cleveland,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_brier,-0.0004463344100637266,-0.001857968867080774,0.0007067940676610656,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,accepted_false_negative_rate,0.14320228894364936,0.08436307834068586,0.21276925459511636,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,aurc,0.11486528450152966,0.07494745721953026,0.15891775762556992,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,brier,0.15223719472343675,0.1296145141966466,0.17587899264492002,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,coverage,0.7010041749174918,0.6598630363036304,0.7442582508250825,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,coverage_gap,-0.0989958250825083,-0.1401369636963697,-0.05574174917491754,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,coverage_policy_failure_rate,0.80002,0.5,0.99,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,error_detection_recall,0.5562058272490453,0.46805944615359835,0.6437455209921759,2000,True,target-specific
+cleveland,platt_coverage_80,platt,coverage,0.8,selective_risk,0.13936474822256997,0.09866049774572039,0.18399446123366214,2000,True,target-specific
+cleveland,platt_nonselective,platt,nonselective,,accepted_false_negative_rate,0.21196273381294964,0.1501420863309353,0.2777769784172661,2000,True,target-specific
+cleveland,platt_nonselective,platt,nonselective,,aurc,0.11486528450152966,0.07494745721953026,0.15891775762556992,2000,True,target-specific
+cleveland,platt_nonselective,platt,nonselective,,brier,0.15223719472343675,0.1296145141966466,0.17587899264492002,2000,True,target-specific
+cleveland,platt_nonselective,platt,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+cleveland,platt_nonselective,platt,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+cleveland,platt_nonselective,platt,nonselective,,selective_risk,0.22152323432343235,0.1803960396039604,0.26522029702970296,2000,True,target-specific
+cleveland,uncalibrated_nonselective,uncalibrated,nonselective,,accepted_false_negative_rate,0.20586194244604314,0.14329856115107914,0.27058273381294956,2000,True,target-specific
+cleveland,uncalibrated_nonselective,uncalibrated,nonselective,,aurc,0.11461017361284678,0.07493352815201104,0.15872129644721486,2000,True,target-specific
+cleveland,uncalibrated_nonselective,uncalibrated,nonselective,,brier,0.15268352913350045,0.13119116407022663,0.17533006556867992,2000,True,target-specific
+cleveland,uncalibrated_nonselective,uncalibrated,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+cleveland,uncalibrated_nonselective,uncalibrated,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+cleveland,uncalibrated_nonselective,uncalibrated,nonselective,,selective_risk,0.22087140264026403,0.1795660066006601,0.264759900990099,2000,True,target-specific
+hungary,paired_difference,paired_difference,paired_difference,,coverage_minus_nonselective_risk,-0.05396213436262558,-0.0726888522192843,-0.036866855063987354,2000,True,target-specific
+hungary,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_aurc,0.000549561916933814,-0.0019734131271849364,0.0030320743420104036,2000,True,target-specific
+hungary,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_brier,-0.00036569981324088895,-0.002952440781636476,0.0018844467974020128,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,accepted_false_negative_rate,0.18428779692168198,0.11024775205213729,0.2615536862841699,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,aurc,0.11861986065550309,0.08171517541792653,0.16044562382765729,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,brier,0.15735762277214366,0.13542169729040643,0.18137355854193224,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,coverage,0.7914336054421769,0.7542500000000001,0.8268401360544217,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,coverage_gap,-0.008566394557823173,-0.04575000000000004,0.026840136054421697,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,coverage_policy_failure_rate,0.338165,0.19,0.51,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,error_detection_recall,0.39463285416766775,0.32069680812321205,0.4731903768110739,2000,True,target-specific
+hungary,platt_coverage_80,platt,coverage,0.8,selective_risk,0.17418216835846284,0.13235559379216644,0.21988133534494078,2000,True,target-specific
+hungary,platt_nonselective,platt,nonselective,,accepted_false_negative_rate,0.23082108490566036,0.1554693396226415,0.30745518867924526,2000,True,target-specific
+hungary,platt_nonselective,platt,nonselective,,aurc,0.11861986065550309,0.08171517541792653,0.16044562382765729,2000,True,target-specific
+hungary,platt_nonselective,platt,nonselective,,brier,0.15735762277214366,0.13542169729040643,0.18137355854193224,2000,True,target-specific
+hungary,platt_nonselective,platt,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+hungary,platt_nonselective,platt,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+hungary,platt_nonselective,platt,nonselective,,selective_risk,0.22814430272108843,0.18636054421768708,0.2701709183673469,2000,True,target-specific
+hungary,uncalibrated_nonselective,uncalibrated,nonselective,,accepted_false_negative_rate,0.22690108490566038,0.15007547169811322,0.30424764150943395,2000,True,target-specific
+hungary,uncalibrated_nonselective,uncalibrated,nonselective,,aurc,0.11807029873856928,0.08113974321608665,0.16024781376639224,2000,True,target-specific
+hungary,uncalibrated_nonselective,uncalibrated,nonselective,,brier,0.1577233225853845,0.136850477410401,0.18026042362958286,2000,True,target-specific
+hungary,uncalibrated_nonselective,uncalibrated,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+hungary,uncalibrated_nonselective,uncalibrated,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+hungary,uncalibrated_nonselective,uncalibrated,nonselective,,selective_risk,0.229694268707483,0.18778741496598644,0.2741505102040816,2000,True,target-specific
+macro_equal,paired_difference,paired_difference,paired_difference,,coverage_minus_nonselective_risk,-0.05758022112656282,-0.06906934099886036,-0.04606475480904726,2000,True,equal cohort weight
+macro_equal,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_aurc,0.000955942680758398,-0.0016171936370826259,0.0035063637297526656,2000,True,equal cohort weight
+macro_equal,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_brier,0.001449650144812561,3.262459160451749e-05,0.002906390898562737,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,accepted_false_negative_rate,0.1740996446406836,0.13920057378817705,0.21184073821818106,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,aurc,0.16631530027099461,0.13733017577249443,0.19713720768642068,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,brier,0.1834404009098761,0.16873724057772171,0.19879720447800106,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,coverage,0.7628128649069903,0.7410302363246373,0.7848333045611989,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,coverage_gap,-0.037187135093009714,-0.058969763675362726,-0.015166695438801031,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,coverage_policy_failure_rate,0.62511375,0.495,0.7250000000000001,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,error_detection_recall,0.4056080544893357,0.36385420735979324,0.4465507372621846,2000,True,equal cohort weight
+macro_equal,platt_coverage_80,platt,coverage,0.8,selective_risk,0.2110146925552991,0.18374481595869016,0.2404661399142926,2000,True,equal cohort weight
+macro_equal,platt_nonselective,platt,nonselective,,accepted_false_negative_rate,0.2252296666726493,0.1933069116587631,0.25967616704567315,2000,True,equal cohort weight
+macro_equal,platt_nonselective,platt,nonselective,,aurc,0.16631530027099461,0.13733017577249443,0.19713720768642068,2000,True,equal cohort weight
+macro_equal,platt_nonselective,platt,nonselective,,brier,0.1834404009098761,0.16873724057772171,0.19879720447800106,2000,True,equal cohort weight
+macro_equal,platt_nonselective,platt,nonselective,,coverage,1.0,1.0,1.0,2000,True,equal cohort weight
+macro_equal,platt_nonselective,platt,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,equal cohort weight
+macro_equal,platt_nonselective,platt,nonselective,,selective_risk,0.2685949136818619,0.2433950713486916,0.29475947577536804,2000,True,equal cohort weight
+macro_equal,uncalibrated_nonselective,uncalibrated,nonselective,,accepted_false_negative_rate,0.22261718293947244,0.1892669104594979,0.256687021458173,2000,True,equal cohort weight
+macro_equal,uncalibrated_nonselective,uncalibrated,nonselective,,aurc,0.16535935759023623,0.13602668551377034,0.19603060517733314,2000,True,equal cohort weight
+macro_equal,uncalibrated_nonselective,uncalibrated,nonselective,,brier,0.18199075076506355,0.16780596042486398,0.19657628682997155,2000,True,equal cohort weight
+macro_equal,uncalibrated_nonselective,uncalibrated,nonselective,,coverage,1.0,1.0,1.0,2000,True,equal cohort weight
+macro_equal,uncalibrated_nonselective,uncalibrated,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,equal cohort weight
+macro_equal,uncalibrated_nonselective,uncalibrated,nonselective,,selective_risk,0.2685494650930343,0.24238178335074673,0.2952674558032583,2000,True,equal cohort weight
+switzerland,paired_difference,paired_difference,paired_difference,,coverage_minus_nonselective_risk,-0.0567672849538681,-0.08766578306094568,-0.02563892896600153,2000,True,target-specific
+switzerland,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_aurc,0.0027217843145382506,-0.00675012475082229,0.012410262306897983,2000,True,target-specific
+switzerland,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_brier,0.0032593931738909747,-0.0011938855364378865,0.008041651841865801,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,accepted_false_negative_rate,0.3041059465939851,0.21892938090288452,0.39745715862999215,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,aurc,0.268681336988386,0.18125916829574956,0.3647639147515789,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,brier,0.22928305438693103,0.18890264094064718,0.27186059602521073,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,coverage,0.7097068292682928,0.6505691056910569,0.7695325203252031,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,coverage_gap,-0.09029317073170737,-0.1494308943089431,-0.030467479674796905,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,coverage_policy_failure_rate,0.77223,0.4,0.98,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,error_detection_recall,0.40619423940206995,0.3161779549460187,0.5001596766678436,2000,True,target-specific
+switzerland,platt_coverage_80,platt,coverage,0.8,selective_risk,0.3024460077290587,0.21903450861241458,0.39156638591403214,2000,True,target-specific
+switzerland,platt_nonselective,platt,nonselective,,accepted_false_negative_rate,0.3584583043478261,0.28139130434782605,0.4395695652173912,2000,True,target-specific
+switzerland,platt_nonselective,platt,nonselective,,aurc,0.268681336988386,0.18125916829574956,0.3647639147515789,2000,True,target-specific
+switzerland,platt_nonselective,platt,nonselective,,brier,0.22928305438693103,0.18890264094064718,0.27186059602521073,2000,True,target-specific
+switzerland,platt_nonselective,platt,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+switzerland,platt_nonselective,platt,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+switzerland,platt_nonselective,platt,nonselective,,selective_risk,0.35921329268292684,0.28422357723577235,0.43758536585365837,2000,True,target-specific
+switzerland,uncalibrated_nonselective,uncalibrated,nonselective,,accepted_false_negative_rate,0.35679308695652173,0.2791282608695652,0.4381869565217391,2000,True,target-specific
+switzerland,uncalibrated_nonselective,uncalibrated,nonselective,,aurc,0.26595955267384774,0.17747498677472423,0.359330892330135,2000,True,target-specific
+switzerland,uncalibrated_nonselective,uncalibrated,nonselective,,brier,0.22602366121304007,0.18759240464134735,0.26587898080684924,2000,True,target-specific
+switzerland,uncalibrated_nonselective,uncalibrated,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+switzerland,uncalibrated_nonselective,uncalibrated,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+switzerland,uncalibrated_nonselective,uncalibrated,nonselective,,selective_risk,0.35773743902439026,0.28178861788617887,0.43651016260162606,2000,True,target-specific
+va,paired_difference,paired_difference,paired_difference,,coverage_minus_nonselective_risk,-0.037432979088895244,-0.05424473606541862,-0.022140881029798175,2000,True,target-specific
+va,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_aurc,0.0002973136028786423,-0.0007983248618045405,0.00147788382938373,2000,True,target-specific
+va,paired_difference,paired_difference,paired_difference,,platt_minus_uncalibrated_brier,0.0033512416286638853,0.001480121506383819,0.005483026831764253,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,accepted_false_negative_rate,0.06480254610341783,0.03570382414942995,0.09880297975881497,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,aurc,0.16309471893855976,0.12715702831974027,0.20374649270729794,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,brier,0.19488373175699303,0.17256528865914594,0.21953036208625024,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,coverage,0.8491068499999999,0.81385,0.8823012499999999,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,coverage_gap,0.049106849999999966,0.013849999999999953,0.08230124999999995,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,coverage_policy_failure_rate,0.59004,0.44,0.7302499999999986,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,error_detection_recall,0.26539929713855964,0.19382337650840814,0.3389289223114656,2000,True,target-specific
+va,platt_coverage_80,platt,coverage,0.8,selective_risk,0.22806584591110476,0.19304786751463518,0.2640154718397065,2000,True,target-specific
+va,platt_nonselective,platt,nonselective,,accepted_false_negative_rate,0.09967654362416108,0.06596979865771811,0.13892785234899327,2000,True,target-specific
+va,platt_nonselective,platt,nonselective,,aurc,0.16309471893855976,0.12715702831974027,0.20374649270729794,2000,True,target-specific
+va,platt_nonselective,platt,nonselective,,brier,0.19488373175699303,0.17256528865914594,0.21953036208625024,2000,True,target-specific
+va,platt_nonselective,platt,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+va,platt_nonselective,platt,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+va,platt_nonselective,platt,nonselective,,selective_risk,0.265498825,0.23394749999999997,0.30005625,2000,True,target-specific
+va,uncalibrated_nonselective,uncalibrated,nonselective,,accepted_false_negative_rate,0.10091261744966443,0.06617281879194632,0.1404697986577181,2000,True,target-specific
+va,uncalibrated_nonselective,uncalibrated,nonselective,,aurc,0.16279740533568113,0.12683959604725262,0.20315901371047768,2000,True,target-specific
+va,uncalibrated_nonselective,uncalibrated,nonselective,,brier,0.19153249012832912,0.16969356633553503,0.21499980616200928,2000,True,target-specific
+va,uncalibrated_nonselective,uncalibrated,nonselective,,coverage,1.0,1.0,1.0,2000,True,target-specific
+va,uncalibrated_nonselective,uncalibrated,nonselective,,error_detection_recall,0.0,0.0,0.0,2000,True,target-specific
+va,uncalibrated_nonselective,uncalibrated,nonselective,,selective_risk,0.26589475,0.23414875,0.3006,2000,True,target-specific

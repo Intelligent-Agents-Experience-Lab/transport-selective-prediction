@@ -1,0 +1,97 @@
+project:
+  name: transportability-calibrated-selective-prediction
+  protocol_version: "1.0.0"
+  package_version: "0.1.0"
+  random_seed_namespace: 20260723
+
+data:
+  dataset_name: UCI Heart Disease
+  dataset_doi: "https://doi.org/10.24432/C52P4X"
+  license: "CC BY 4.0"
+  archive_url: "https://archive.ics.uci.edu/static/public/45/heart+disease.zip"
+  raw_directory: data/raw
+  extracted_directory: data/raw/uci_heart_disease
+  processed_directory: data/processed
+  cohorts:
+    cleveland:
+      preferred_file: processed.cleveland.data
+      fallback_file: cleveland.data
+    hungary:
+      preferred_file: processed.hungarian.data
+      fallback_file: hungarian.data
+    switzerland:
+      preferred_file: processed.switzerland.data
+      fallback_file: switzerland.data
+    va:
+      preferred_file: processed.va.data
+      fallback_file: long-beach-va.data
+  predictors:
+    continuous: [age, trestbps, chol, thalach, oldpeak]
+    categorical: [sex, cp, fbs, restecg, exang, slope, ca, thal]
+  core_missingness_max: 0.30
+
+analysis:
+  split:
+    training: 0.60
+    calibration: 0.20
+    policy: 0.20
+    stratify_by: [cohort, disease]
+  seeds:
+    start: 0
+    stop: 100
+  logistic_regression:
+    c_grid: [0.01, 0.1, 1.0, 10.0, 100.0]
+    cv_folds: 5
+    scoring: neg_log_loss
+    max_iter: 2000
+  calibration_methods: [uncalibrated, platt]
+  fixed_confidence_thresholds: [0.70, 0.80, 0.90]
+  coverage_targets: [0.70, 0.80, 0.90]
+  primary_coverage_target: 0.80
+  risk_targets: [0.05, 0.10, 0.15]
+  coverage_failure_tolerance: 0.05
+  risk_ucb:
+    alpha: 0.05
+    method: clopper_pearson
+  probability_clip: 1.0e-6
+  ece_bins: 10
+  bootstrap:
+    repetitions: 2000
+    stratified_by_outcome: true
+    resample_source_seeds: true
+  adaptation:
+    fractions: [0.10, 0.20, 0.40]
+    repetitions: 200
+    max_sampling_attempts: 100
+    policy: coverage
+    policy_target: 0.80
+  subgroup:
+    variable: sex
+    unstable_min_events: 10
+    unstable_min_nonevents: 10
+  save_models: true
+
+extensions:
+  enabled: true
+  pilot_seeds: [0, 1, 2, 3, 4]
+  maximum_projected_cpu_hours: 24
+  extended_feature_panel: true
+  isotonic_calibration: true
+  directed_transfers: true
+  random_forest: true
+  gradient_boosting: true
+  beta_calibration: false
+  conformal_ambiguity: false
+  source_target_classifier: false
+  population_stability_index: false
+  explainable_boosting_machine: false
+  full_target_retraining: false
+
+reporting:
+  target_journal: BMC Medical Informatics and Decision Making
+  guideline: TRIPOD+AI
+  manuscript_directory: manuscript
+  results_directory: results
+  figures_directory: results/figures
+  tables_directory: results/tables
+  abstract_word_limit: 350

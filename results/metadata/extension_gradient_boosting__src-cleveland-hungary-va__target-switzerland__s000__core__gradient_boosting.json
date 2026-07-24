@@ -1,0 +1,32 @@
+{
+  "best_parameters": null,
+  "calibration_methods": [
+    "uncalibrated",
+    "platt"
+  ],
+  "config_sha256": "27f457cb20451f13a955b676654f83f7e73e3e0a166035781995dc5f55cd7d62",
+  "created_utc": "2026-07-23T07:34:17.086055+00:00",
+  "data_sha256": "e0432020c7b503fb62f8bcd2209fd35f917983368ecf4e325e7d5a09450ee7d5",
+  "elapsed_seconds": 0.6691925999766681,
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "cp",
+    "restecg",
+    "exang"
+  ],
+  "model": "gradient_boosting",
+  "seed": 0,
+  "source_cohorts": [
+    "cleveland",
+    "hungary",
+    "va"
+  ],
+  "status": "complete",
+  "stem": "extension_gradient_boosting__src-cleveland-hungary-va__target-switzerland__s000__core__gradient_boosting",
+  "target_cohort": "switzerland"
+}

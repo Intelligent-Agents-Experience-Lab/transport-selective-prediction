@@ -1,0 +1,57 @@
+{
+  "extensions": {
+    "beta_calibration": {
+      "status": "disabled_by_protocol"
+    },
+    "conformal_ambiguity": {
+      "status": "disabled_by_protocol"
+    },
+    "directed_transfers": {
+      "jobs": 60,
+      "status": "pilot_complete"
+    },
+    "explainable_boosting_machine": {
+      "status": "disabled_by_protocol"
+    },
+    "feature_panel": {
+      "jobs": 20,
+      "status": "pilot_complete"
+    },
+    "full_target_retraining": {
+      "status": "disabled_by_protocol"
+    },
+    "gradient_boosting": {
+      "jobs": 20,
+      "status": "pilot_complete"
+    },
+    "isotonic": {
+      "jobs": 20,
+      "status": "pilot_complete"
+    },
+    "population_stability_index": {
+      "status": "disabled_by_protocol"
+    },
+    "random_forest": {
+      "jobs": 20,
+      "status": "pilot_complete"
+    },
+    "source_target_classifier": {
+      "status": "disabled_by_protocol"
+    }
+  },
+  "gate": {
+    "completed_core_jobs": 400,
+    "core_failures": 0,
+    "evaluated_utc": "2026-07-23T07:32:08.595490+00:00",
+    "expected_core_jobs": 400,
+    "ingestion_audit_passed": true,
+    "maximum_projected_cpu_hours": 24.0,
+    "mean_core_job_seconds": 1.031231928751149,
+    "passed": true,
+    "planned_extension_jobs": 140,
+    "primary_validation_passed": true,
+    "projected_extension_cpu_hours": 0.04010346389587802,
+    "protocol_lock_present": true
+  },
+  "status": "complete"
+}

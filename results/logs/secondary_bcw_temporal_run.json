@@ -1,0 +1,9 @@
+{
+  "completed_or_skipped_jobs": 400,
+  "completed_utc": "2026-07-24T07:57:42.636584+00:00",
+  "expected_jobs": 400,
+  "failure_count": 0,
+  "parallel_jobs": 4,
+  "primary_result_lock_sha256": "9f0b5431a2941c5867dac9554b73b875b2f6dc5b0308d95bb8fec423ccc75a00",
+  "result_set": "secondary_bcw_temporal"
+}

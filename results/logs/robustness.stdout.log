@@ -1,0 +1,83 @@
+{
+  "created_utc": "2026-07-23T10:39:31.460182+00:00",
+  "analysis_config_sha256": "27f457cb20451f13a955b676654f83f7e73e3e0a166035781995dc5f55cd7d62",
+  "robustness_config": "config\\robustness.yaml",
+  "robustness_config_sha256": "ce13400d55a5017800bb027ea804fe8bba21fb4fa873bbfc4188e2f6845b56c8",
+  "gate": {
+    "result_lock_present": true,
+    "primary_validation_present": true,
+    "config_sha256_matches_locked_primary": true,
+    "locked_primary_jobs": 400,
+    "expected_primary_jobs": 400,
+    "passed": true
+  },
+  "result_sets": {
+    "robust_extension_feature_panel": {
+      "status": "complete",
+      "jobs": 400,
+      "extension": "feature_panel",
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    },
+    "robust_extension_isotonic": {
+      "status": "complete",
+      "jobs": 400,
+      "extension": "isotonic",
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    },
+    "robust_extension_directed": {
+      "status": "complete",
+      "jobs": 1200,
+      "extension": "directed_transfers",
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    },
+    "robust_extension_random_forest": {
+      "status": "complete",
+      "jobs": 400,
+      "extension": "random_forest",
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    },
+    "robust_extension_gradient_boosting": {
+      "status": "complete",
+      "jobs": 400,
+      "extension": "gradient_boosting",
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    },
+    "robust_policy_split_cal10_policy30": {
+      "status": "complete",
+      "jobs": 400,
+      "label": "60/10/30",
+      "split": {
+        "training": 0.6,
+        "calibration": 0.1,
+        "policy": 0.3
+      },
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    },
+    "robust_policy_split_cal30_policy10": {
+      "status": "complete",
+      "jobs": 400,
+      "label": "60/30/10",
+      "split": {
+        "training": 0.6,
+        "calibration": 0.3,
+        "policy": 0.1
+      },
+      "seed_min": 0,
+      "seed_max": 99,
+      "n_seeds": 100
+    }
+  },
+  "status": "complete"
+}

@@ -1,0 +1,17 @@
+{
+  "implementation": "CPython",
+  "packages": {
+    "PyYAML": "6.0.2",
+    "joblib": "1.5.1",
+    "matplotlib": "3.10.1",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pyarrow": "22.0.0",
+    "pytest": "9.0.2",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.15.3",
+    "seaborn": "0.13.2"
+  },
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.13.2"
+}

@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-07-23T12:33:34.493274+00:00",
+  "full_seed_extension_rows": 180,
+  "policy_split_rows": 312,
+  "robustness_config": "config\\robustness.yaml",
+  "robustness_config_sha256": "ce13400d55a5017800bb027ea804fe8bba21fb4fa873bbfc4188e2f6845b56c8",
+  "tables": [
+    "results\\tables\\full_seed_extension_robustness.csv",
+    "results\\tables\\full_seed_extension_robustness.tex",
+    "results\\tables\\policy_split_sensitivity.csv",
+    "results\\tables\\policy_split_sensitivity.tex",
+    "results\\tables\\claim_evidence.csv",
+    "manuscript\\claim_evidence.csv"
+  ],
+  "validation": {
+    "expected_metadata_fragments": {
+      "robust_extension_directed": 1200,
+      "robust_extension_feature_panel": 400,
+      "robust_extension_gradient_boosting": 400,
+      "robust_extension_isotonic": 400,
+      "robust_extension_random_forest": 400,
+      "robust_policy_split_cal10_policy30": 400,
+      "robust_policy_split_cal30_policy10": 400
+    },
+    "failure_counts": {
+      "robust_extension_directed": 0,
+      "robust_extension_feature_panel": 0,
+      "robust_extension_gradient_boosting": 0,
+      "robust_extension_isotonic": 0,
+      "robust_extension_random_forest": 0,
+      "robust_policy_split_cal10_policy30": 0,
+      "robust_policy_split_cal30_policy10": 0
+    },
+    "observed_metadata_fragments": {
+      "robust_extension_directed": 1200,
+      "robust_extension_feature_panel": 400,
+      "robust_extension_gradient_boosting": 400,
+      "robust_extension_isotonic": 400,
+      "robust_extension_random_forest": 400,
+      "robust_policy_split_cal10_policy30": 400,
+      "robust_policy_split_cal30_policy10": 400
+    },
+    "passed": true,
+    "problems": [],
+    "robustness_config": "config\\robustness.yaml",
+    "robustness_config_sha256": "ce13400d55a5017800bb027ea804fe8bba21fb4fa873bbfc4188e2f6845b56c8",
+    "validated_utc": "2026-07-23T12:32:41.968339+00:00"
+  }
+}

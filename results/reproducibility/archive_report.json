@@ -1,0 +1,13 @@
+{
+  "archive": "results\\reproducibility\\transport_selective_reproducibility.zip",
+  "archive_sha256": "7168ce63ede9304d0bfd15babc4bc715fa94fdec766455753ae223f0e59b3782",
+  "created_utc": "2026-07-24T08:12:22.668252+00:00",
+  "excludes": [
+    "official raw cohort files (redownloaded from checksummed UCI URL)",
+    "fitted models",
+    "patient-level prediction and split fragments",
+    "temporary LaTeX build files"
+  ],
+  "files": 133,
+  "manifest_sha256": "bd3b7047f3ba55c9daed803e40b27c0b44a689a17eeac05a16fd98db3b6db468"
+}

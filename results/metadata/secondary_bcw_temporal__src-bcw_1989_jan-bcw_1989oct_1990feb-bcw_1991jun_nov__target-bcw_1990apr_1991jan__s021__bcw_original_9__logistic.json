@@ -1,0 +1,44 @@
+{
+  "best_parameters": {
+    "model__C": 1.0
+  },
+  "calibration_methods": [
+    "uncalibrated",
+    "platt"
+  ],
+  "config_sha256": "13d3d5682c71f65cec714ad9c625b8e79d1762698ae2eb4c692920a64a7457b1",
+  "created_utc": "2026-07-24T07:56:32.634228+00:00",
+  "data_sha256": "99ebbf80e0a7d27f2cbe974d453b9eafb720ae8d26ed492ef7c92f5430a7bb4a",
+  "elapsed_seconds": 0.8045816999997442,
+  "features": [
+    "clump_thickness",
+    "uniformity_cell_size",
+    "uniformity_cell_shape",
+    "marginal_adhesion",
+    "single_epithelial_cell_size",
+    "bare_nuclei",
+    "bland_chromatin",
+    "normal_nucleoli",
+    "mitoses"
+  ],
+  "model": "logistic",
+  "saved_model": false,
+  "seed": 21,
+  "source_cohorts": [
+    "bcw_1989_jan",
+    "bcw_1989oct_1990feb",
+    "bcw_1991jun_nov"
+  ],
+  "split": {
+    "calibration": 0.2,
+    "policy": 0.2,
+    "stratify_by": [
+      "cohort",
+      "disease"
+    ],
+    "training": 0.6
+  },
+  "status": "complete",
+  "stem": "secondary_bcw_temporal__src-bcw_1989_jan-bcw_1989oct_1990feb-bcw_1991jun_nov__target-bcw_1990apr_1991jan__s021__bcw_original_9__logistic",
+  "target_cohort": "bcw_1990apr_1991jan"
+}

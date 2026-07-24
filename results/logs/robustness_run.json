@@ -1,0 +1,83 @@
+{
+  "analysis_config_sha256": "27f457cb20451f13a955b676654f83f7e73e3e0a166035781995dc5f55cd7d62",
+  "created_utc": "2026-07-23T10:39:31.460182+00:00",
+  "gate": {
+    "config_sha256_matches_locked_primary": true,
+    "expected_primary_jobs": 400,
+    "locked_primary_jobs": 400,
+    "passed": true,
+    "primary_validation_present": true,
+    "result_lock_present": true
+  },
+  "result_sets": {
+    "robust_extension_directed": {
+      "extension": "directed_transfers",
+      "jobs": 1200,
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "status": "complete"
+    },
+    "robust_extension_feature_panel": {
+      "extension": "feature_panel",
+      "jobs": 400,
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "status": "complete"
+    },
+    "robust_extension_gradient_boosting": {
+      "extension": "gradient_boosting",
+      "jobs": 400,
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "status": "complete"
+    },
+    "robust_extension_isotonic": {
+      "extension": "isotonic",
+      "jobs": 400,
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "status": "complete"
+    },
+    "robust_extension_random_forest": {
+      "extension": "random_forest",
+      "jobs": 400,
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "status": "complete"
+    },
+    "robust_policy_split_cal10_policy30": {
+      "jobs": 400,
+      "label": "60/10/30",
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "split": {
+        "calibration": 0.1,
+        "policy": 0.3,
+        "training": 0.6
+      },
+      "status": "complete"
+    },
+    "robust_policy_split_cal30_policy10": {
+      "jobs": 400,
+      "label": "60/30/10",
+      "n_seeds": 100,
+      "seed_max": 99,
+      "seed_min": 0,
+      "split": {
+        "calibration": 0.3,
+        "policy": 0.1,
+        "training": 0.6
+      },
+      "status": "complete"
+    }
+  },
+  "robustness_config": "config\\robustness.yaml",
+  "robustness_config_sha256": "ce13400d55a5017800bb027ea804fe8bba21fb4fa873bbfc4188e2f6845b56c8",
+  "status": "complete"
+}

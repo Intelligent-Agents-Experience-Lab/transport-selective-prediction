@@ -1,0 +1,29 @@
+﻿\begin{table}[!htbp]
+\caption{Full-seed extension robustness. Values are mean (SD) across target units; directed rows use 12 source-target transfer units.}
+\label{tab:full-seed-extensions}
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}lllllrr@{}}
+\toprule
+Variant & Cal. & AUROC high & Brier low & AURC low & Units & Seeds \\
+\midrule
+Core GB pooled & platt & 0.678 (0.038) & 0.294 (0.019) & 0.293 (0.022) & 4 & 100 \\
+Core GB pooled & raw & 0.773 (0.080) & 0.200 (0.025) & 0.162 (0.031) & 4 & 100 \\
+Core RF pooled & platt & 0.808 (0.078) & 0.163 (0.016) & 0.130 (0.028) & 4 & 100 \\
+Core RF pooled & raw & 0.808 (0.078) & 0.159 (0.017) & 0.122 (0.034) & 4 & 100 \\
+Core isotonic pooled & isotonic & 0.773 (0.090) & 0.190 (0.033) & 0.178 (0.079) & 4 & 100 \\
+Core logistic directed & platt & 0.726 (0.107) & 0.279 (0.124) & 0.313 (0.190) & 12 & 100 \\
+Core logistic directed & raw & 0.762 (0.087) & 0.270 (0.117) & 0.287 (0.182) & 12 & 100 \\
+Core logistic pooled & platt & 0.783 (0.089) & 0.183 (0.036) & 0.166 (0.071) & 4 & 100 \\
+Core logistic pooled & raw & 0.783 (0.089) & 0.182 (0.034) & 0.165 (0.070) & 4 & 100 \\
+Extended logistic pooled & platt & 0.789 (0.092) & 0.185 (0.018) & 0.165 (0.028) & 4 & 100 \\
+Extended logistic pooled & raw & 0.789 (0.092) & 0.185 (0.015) & 0.165 (0.026) & 4 & 100 \\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}
+\FloatBarrier
+
+
+

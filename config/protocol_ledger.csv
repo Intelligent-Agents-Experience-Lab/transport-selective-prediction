@@ -1,0 +1,9 @@
+rq_id,status,analysis,required_artifact,planned_claim
+RQ1,core,External discrimination and calibration,results/tables/model_performance.csv,Calibration can deteriorate across historical cohorts even when discrimination is retained.
+RQ2,core,Risk-coverage curves,results/figures/risk_coverage.pdf,Selective risk generally changes as coverage is reduced.
+RQ3,core,Fixed source-policy transfer,results/tables/policy_transport.csv,Source-selected abstention policies may miss their intended risk or coverage targets externally.
+RQ4,core,Uncalibrated versus Platt comparison,results/tables/calibration_comparison.csv,Probability calibration and error ranking are related but distinct reliability properties.
+RQ5,core,Simulated target adaptation,results/tables/target_adaptation.csv,Limited labelled target data may improve calibration or policy reliability.
+RQ6,core,Sex subgroup reliability audit,results/tables/subgroup_audit.csv,Subgroup estimates can differ and must be interpreted with uncertainty.
+RQ7,extension,Core versus extended feature panel,results/tables/feature_panel_sensitivity.csv,Cohort-specific missingness can influence confidence and policy transfer.
+

@@ -1,0 +1,10 @@
+{
+  "completed_jobs": 400,
+  "expected_jobs": 400,
+  "expected_rows_per_job": 2400,
+  "passed": true,
+  "problems": [],
+  "total_draw_strategy_records": 960000,
+  "validated_utc": "2026-07-23T08:32:57.191488+00:00",
+  "worker_stderr_logs_checked": 8
+}

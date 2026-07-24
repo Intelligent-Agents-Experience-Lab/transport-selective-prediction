@@ -1,0 +1,5 @@
+cohort,n,disease_n,disease_prevalence,female_n,male_n
+cleveland,303,139,0.4587458745874587,97,206
+hungary,294,106,0.3605442176870748,81,213
+switzerland,123,115,0.934959349593496,10,113
+va,200,149,0.745,6,194

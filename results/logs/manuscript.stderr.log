@@ -1,0 +1,84 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "G:\My Drive\Research\Research Papers\2026\Transportability of calibrated model\src\transport_selective\__main__.py", line 4, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "G:\My Drive\Research\Research Papers\2026\Transportability of calibrated model\src\transport_selective\cli.py", line 104, in main
+    result = compile_manuscript(config, root)
+  File "G:\My Drive\Research\Research Papers\2026\Transportability of calibrated model\src\transport_selective\manuscript.py", line 195, in compile_manuscript
+    raise RuntimeError(
+    ...<4 lines>...
+    )
+RuntimeError: LaTeX compilation failed.
+STDOUT:
+Transportability of calibrated model\\manuscript\\build\\main.pdf",
+  "rootFile": "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\manuscript\\main.tex",
+  "tectonic": {
+    "checked": [
+      {
+        "path": "C:\\Users\\Jamil\\.codex\\plugins\\cache\\openai-bundled\\latex\\0.2.4\\bin\\tectonic.exe",
+        "source": "bundled"
+      }
+    ],
+    "path": "C:\\Users\\Jamil\\.codex\\plugins\\cache\\openai-bundled\\latex\\0.2.4\\bin\\tectonic.exe",
+    "reason": "Tectonic executable is available.",
+    "source": "bundled",
+    "status": "available",
+    "version": "Tectonic 0.16.9"
+  },
+  "tectonicSuitability": {
+    "reasons": [
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\manuscript\\main.tex: bibliography tooling"
+    ],
+    "scannedFiles": [
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\manuscript\\main.tex",
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\manuscript\\discussion_results.tex",
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\results\\tables\\target_adaptation.tex",
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\results\\tables\\policy_transport.tex",
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\results\\tables\\model_performance.tex",
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\manuscript\\results_summary.tex",
+      "G:\\My Drive\\Research\\Research Papers\\2026\\Transportability of calibrated model\\manuscript\\abstract_results.tex"
+    ],
+    "suitable": false
+  },
+  "texliveDetection": {
+    "activeBinDir": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64",
+    "commands": {
+      "biber": {
+        "path": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\biber.EXE",
+        "version": "present"
+      },
+      "kpsewhich": {
+        "path": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\kpsewhich.EXE",
+        "version": "MiKTeX 25.12"
+      },
+      "latexmk": {
+        "path": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+        "version": "Sorry, but latexmk.EXE did not succeed for the following reason:"
+      },
+      "lualatex": {
+        "path": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\lualatex.EXE",
+        "version": "This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12)"
+      },
+      "pdflatex": {
+        "path": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\pdflatex.EXE",
+        "version": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)"
+      },
+      "xelatex": {
+        "path": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\xelatex.EXE",
+        "version": "MiKTeX-XeTeX 4.16 (MiKTeX 25.12)"
+      }
+    },
+    "knownTexBinDirs": [],
+    "missingRecommended": [],
+    "missingRequired": [],
+    "reason": "Required TeX tools are available.",
+    "searchPath": "C:\\Users\\Jamil\\.codex\\tmp\\arg0\\codex-arg0WLGu9u;C:\\Users\\Jamil\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;C:\\Python313\\Scripts;C:\\Python313;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0;C:\\WINDOWS\\System32\\OpenSSH;d:\\Programs\\cursor\\resources\\app\\bin;D:\\Programs\\nodejs;C:\\ProgramData\\chocolatey\\bin;D:\\Programs\\Git\\cmd;C:\\Program Files\\Docker\\Docker\\resources\\bin;D:\\Programs\\cursor\\cursor\\resources\\app\\bin;C:\\Program Files\\MiKTeX\\miktex\\bin\\x64;C:\\Program Files\\Calibre2;C:\\Program Files\\PuTTY;C:\\Users\\Jamil\\AppData\\Local\\com.LangflowDesktop\\uv;C:\\Users\\Jamil\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts;C:\\Users\\Jamil\\AppData\\Local\\hermes\\bin;d:\\Programs\\Trae\\bin;C:\\Users\\Jamil\\scoop\\shims;C:\\Users\\Jamil\\.local\\bin;C:\\Users\\Jamil\\AppData\\Local\\Microsoft\\WindowsApps;D:\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\Jamil\\AppData\\Roaming\\npm;C:\\Users\\Jamil\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\Jamil\\.deno\\bin;C:\\Users\\Jamil\\AppData\\Local\\Programs\\Ollama;C:\\Users\\Jamil\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;D:\\Programs\\Windsurf\\bin;C:\\Users\\Jamil\\.lmstudio\\bin;C:\\Users\\Jamil\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64;C:\\Users\\Jamil\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe;D:\\Antigravity IDE\\bin;C:\\Users\\Jamil\\AppData\\Local\\Programs\\Antigravity IDE\\bin;C:\\Users\\Jamil\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\Jamil\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback;C:\\Users\\Jamil\\AppData\\Local\\OpenAI\\Codex\\bin\\ada252862d154cdd;C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.707.3748.0_x64__2p2nqsd0c76g0\\app\\resources",
+    "status": "existing-usable",
+    "texmfroot": null
+  }
+}
+
+STDERR:
+

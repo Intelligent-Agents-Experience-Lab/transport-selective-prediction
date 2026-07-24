@@ -1,0 +1,19 @@
+{
+  "artifact_counts": {
+    "metadata": 400,
+    "metrics": 400,
+    "policies": 400,
+    "predictions": 400,
+    "splits": 400
+  },
+  "configuration_hash_consistent": true,
+  "data_hash_consistent": true,
+  "expected_jobs": 400,
+  "logged_failures": 0,
+  "observed_target_seed_jobs": 400,
+  "passed": true,
+  "prediction_fragment_completeness": true,
+  "problems": [],
+  "split_disjointness_and_target_exclusion": true,
+  "validated_utc": "2026-07-24T09:22:33.737642+00:00"
+}

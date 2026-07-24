@@ -1,0 +1,26 @@
+{
+  "expected_metadata_fragments": {
+    "extension_directed": 60,
+    "extension_feature_panel": 20,
+    "extension_gradient_boosting": 20,
+    "extension_isotonic": 20,
+    "extension_random_forest": 20
+  },
+  "failure_counts": {
+    "extension_directed": 0,
+    "extension_feature_panel": 0,
+    "extension_gradient_boosting": 0,
+    "extension_isotonic": 0,
+    "extension_random_forest": 0
+  },
+  "observed_metadata_fragments": {
+    "extension_directed": 60,
+    "extension_feature_panel": 20,
+    "extension_gradient_boosting": 20,
+    "extension_isotonic": 20,
+    "extension_random_forest": 20
+  },
+  "passed": true,
+  "problems": [],
+  "validated_utc": "2026-07-23T08:32:57.250829+00:00"
+}

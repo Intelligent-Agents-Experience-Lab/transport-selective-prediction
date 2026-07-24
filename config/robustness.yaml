@@ -1,0 +1,28 @@
+enabled: true
+
+full_seed_extensions:
+  enabled: true
+  seeds: analysis
+  extensions:
+    - feature_panel
+    - isotonic
+    - directed_transfers
+    - random_forest
+    - gradient_boosting
+
+policy_split_sensitivity:
+  enabled: true
+  seeds: analysis
+  variants:
+    - label: 60/10/30
+      result_set: robust_policy_split_cal10_policy30
+      split:
+        training: 0.60
+        calibration: 0.10
+        policy: 0.30
+    - label: 60/30/10
+      result_set: robust_policy_split_cal30_policy10
+      split:
+        training: 0.60
+        calibration: 0.30
+        policy: 0.10

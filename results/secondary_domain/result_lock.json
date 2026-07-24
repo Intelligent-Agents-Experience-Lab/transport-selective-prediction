@@ -1,0 +1,18 @@
+{
+  "analysis_role": "exploratory_cross_domain_extension",
+  "artifacts": {
+    "manuscript\\cross_domain_conclusion.tex": "52f99129f71fe3bd1d72eff272a3f8938f8d4dd151b14be43e641403cad30b7a",
+    "manuscript\\secondary_domain_abstract.tex": "f12857854b95ac9ba3e60eff7b035b230f6430d0b3c7ecd0fa19aefdea4b96ff",
+    "manuscript\\secondary_domain_discussion.tex": "6315153f2e84df699c62f9e46f62353ffcaea3b11e57f350c871c1e240a06af2",
+    "manuscript\\secondary_domain_results.tex": "e761a76d433785063c1b3017f357696f645bc5ab6e69ddc1acddbecd13c7946d",
+    "results\\tables\\secondary_domain_breast_cancer.csv": "6f30399b77cfe45abe2e647d2e3d590606a83ac0ad7c0f930cc736ee9369df0a",
+    "results\\tables\\secondary_domain_breast_cancer.tex": "cec169292c9e1f18eb4c85369d4ff18648c94846d36bacab1dd709ecc8004b9c"
+  },
+  "expected_jobs": 400,
+  "locked_utc": "2026-07-24T08:10:42.244262+00:00",
+  "observed_jobs": 400,
+  "primary_result_lock_sha256": "9f0b5431a2941c5867dac9554b73b875b2f6dc5b0308d95bb8fec423ccc75a00",
+  "processed_data_sha256": "99ebbf80e0a7d27f2cbe974d453b9eafb720ae8d26ed492ef7c92f5430a7bb4a",
+  "secondary_config_sha256": "cfab2f1136846c0a5a6d2cb930999aaefbecb4a1b62d51c4d94848c716dad542",
+  "validation_passed": true
+}

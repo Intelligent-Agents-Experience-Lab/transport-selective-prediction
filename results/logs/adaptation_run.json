@@ -1,0 +1,352 @@
+[
+  {
+    "elapsed_seconds": 24.875666800013278,
+    "records": 2400,
+    "seed": 0,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 24.846579699980794,
+    "records": 2400,
+    "seed": 1,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 26.029450800007908,
+    "records": 2400,
+    "seed": 2,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 26.970893199992133,
+    "records": 2400,
+    "seed": 3,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 26.493976899975678,
+    "records": 2400,
+    "seed": 4,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 26.708071700006258,
+    "records": 2400,
+    "seed": 5,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.212026599998353,
+    "records": 2400,
+    "seed": 6,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.56504779998795,
+    "records": 2400,
+    "seed": 7,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.17367170000216,
+    "records": 2400,
+    "seed": 8,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 30.156752000009874,
+    "records": 2400,
+    "seed": 9,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.879587200004607,
+    "records": 2400,
+    "seed": 10,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.152493900008267,
+    "records": 2400,
+    "seed": 11,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.332853100000648,
+    "records": 2400,
+    "seed": 12,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.096557900018524,
+    "records": 2400,
+    "seed": 13,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.99161820000154,
+    "records": 2400,
+    "seed": 14,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.98414050001884,
+    "records": 2400,
+    "seed": 15,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.72573440000997,
+    "records": 2400,
+    "seed": 16,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.125826100003906,
+    "records": 2400,
+    "seed": 17,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.310903100005817,
+    "records": 2400,
+    "seed": 18,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 27.785564999998314,
+    "records": 2400,
+    "seed": 19,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 25.81765829998767,
+    "records": 2400,
+    "seed": 20,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 27.845539699977962,
+    "records": 2400,
+    "seed": 21,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 27.11901629998465,
+    "records": 2400,
+    "seed": 22,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 30.33638749999227,
+    "records": 2400,
+    "seed": 23,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 30.39006320000044,
+    "records": 2400,
+    "seed": 24,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 27.502032800024608,
+    "records": 2400,
+    "seed": 25,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 31.18691509999917,
+    "records": 2400,
+    "seed": 26,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.662574399990262,
+    "records": 2400,
+    "seed": 27,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 30.631420199992135,
+    "records": 2400,
+    "seed": 28,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.98494649998611,
+    "records": 2400,
+    "seed": 29,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.764935800019884,
+    "records": 2400,
+    "seed": 30,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 30.15945209999336,
+    "records": 2400,
+    "seed": 31,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.989606199989794,
+    "records": 2400,
+    "seed": 32,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.988001399993664,
+    "records": 2400,
+    "seed": 33,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 31.857345700002043,
+    "records": 2400,
+    "seed": 34,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 31.24308989997371,
+    "records": 2400,
+    "seed": 35,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 30.518382600013865,
+    "records": 2400,
+    "seed": 36,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 27.385728199995356,
+    "records": 2400,
+    "seed": 37,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.455642599990824,
+    "records": 2400,
+    "seed": 38,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.955789200001163,
+    "records": 2400,
+    "seed": 39,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.657483000017237,
+    "records": 2400,
+    "seed": 40,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.827392200008035,
+    "records": 2400,
+    "seed": 41,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 28.596528399997624,
+    "records": 2400,
+    "seed": 42,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.71240710001439,
+    "records": 2400,
+    "seed": 43,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 27.25496039999416,
+    "records": 2400,
+    "seed": 44,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 29.365198400017107,
+    "records": 2400,
+    "seed": 45,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 22.697924199979752,
+    "records": 2400,
+    "seed": 46,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 22.932466800004477,
+    "records": 2400,
+    "seed": 47,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 20.95343990001129,
+    "records": 2400,
+    "seed": 48,
+    "status": "complete",
+    "target": "cleveland"
+  },
+  {
+    "elapsed_seconds": 19.862338000006275,
+    "records": 2400,
+    "seed": 49,
+    "status": "complete",
+    "target": "cleveland"
+  }
+]

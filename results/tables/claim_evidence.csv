@@ -1,0 +1,8 @@
+claim_id,manuscript_location,claim_text,supporting_table_figure_or_query,status
+RQ1,Introduction/Results/Discussion,Calibration can deteriorate across historical cohorts even when discrimination is retained.,results/tables/model_performance.csv,supported_artifact_present
+RQ2,Introduction/Results/Discussion,Selective risk generally changes as coverage is reduced.,results/figures/risk_coverage.pdf,supported_artifact_present
+RQ3,Introduction/Results/Discussion,Source-selected abstention policies may miss their intended risk or coverage targets externally.,results/tables/policy_transport.csv,supported_artifact_present
+RQ4,Introduction/Results/Discussion,Probability calibration and error ranking are related but distinct reliability properties.,results/tables/calibration_comparison.csv,supported_artifact_present
+RQ5,Introduction/Results/Discussion,Limited labelled target data may improve calibration or policy reliability.,results/tables/target_adaptation.csv,supported_artifact_present
+RQ6,Introduction/Results/Discussion,Subgroup estimates can differ and must be interpreted with uncertainty.,results/tables/subgroup_audit.csv,supported_artifact_present
+RQ7,Introduction/Results/Discussion,Cohort-specific missingness can influence confidence and policy transfer.,results/tables/feature_panel_sensitivity.csv,supported_artifact_present

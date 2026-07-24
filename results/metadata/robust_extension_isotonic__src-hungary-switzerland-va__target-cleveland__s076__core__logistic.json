@@ -1,0 +1,43 @@
+{
+  "best_parameters": {
+    "model__C": 0.1
+  },
+  "calibration_methods": [
+    "isotonic"
+  ],
+  "config_sha256": "27f457cb20451f13a955b676654f83f7e73e3e0a166035781995dc5f55cd7d62",
+  "created_utc": "2026-07-23T10:48:35.447544+00:00",
+  "data_sha256": "e0432020c7b503fb62f8bcd2209fd35f917983368ecf4e325e7d5a09450ee7d5",
+  "elapsed_seconds": 0.882644800003618,
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "cp",
+    "restecg",
+    "exang"
+  ],
+  "model": "logistic",
+  "saved_model": false,
+  "seed": 76,
+  "source_cohorts": [
+    "hungary",
+    "switzerland",
+    "va"
+  ],
+  "split": {
+    "calibration": 0.2,
+    "policy": 0.2,
+    "stratify_by": [
+      "cohort",
+      "disease"
+    ],
+    "training": 0.6
+  },
+  "status": "complete",
+  "stem": "robust_extension_isotonic__src-hungary-switzerland-va__target-cleveland__s076__core__logistic",
+  "target_cohort": "cleveland"
+}

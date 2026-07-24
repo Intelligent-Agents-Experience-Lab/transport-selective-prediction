@@ -1,0 +1,34 @@
+{
+  "best_parameters": {
+    "model__C": 0.1
+  },
+  "calibration_methods": [
+    "uncalibrated",
+    "platt"
+  ],
+  "config_sha256": "27f457cb20451f13a955b676654f83f7e73e3e0a166035781995dc5f55cd7d62",
+  "created_utc": "2026-07-23T06:55:23.346286+00:00",
+  "data_sha256": "e0432020c7b503fb62f8bcd2209fd35f917983368ecf4e325e7d5a09450ee7d5",
+  "elapsed_seconds": 0.9532340000150725,
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "cp",
+    "restecg",
+    "exang"
+  ],
+  "model": "logistic",
+  "seed": 77,
+  "source_cohorts": [
+    "cleveland",
+    "switzerland",
+    "va"
+  ],
+  "status": "complete",
+  "stem": "primary__src-cleveland-switzerland-va__target-hungary__s077__core__logistic",
+  "target_cohort": "hungary"
+}

@@ -1,0 +1,16 @@
+{
+  "audit_report_sha256": "7ebd08b563be4bfa4da1d3c23df44fe9153311c5c88ad96953e179ffa2ef3a12",
+  "config_file_sha256": "d7aebb0ee21459bf960da7f717adeac980cb104730fdecc610bbadb3ff7f4f65",
+  "config_sha256": "27f457cb20451f13a955b676654f83f7e73e3e0a166035781995dc5f55cd7d62",
+  "coverage_failure_tolerance": 0.05,
+  "ethics_submission_gate": "institutional confirmation required before submission",
+  "feature_panels_sha256": "26b8047e3dabab5aada054d1a48bf1c3edcb3d34f07b91e658c13ffe27837ca5",
+  "frozen": true,
+  "frozen_utc": "2026-07-23T06:46:39.390331+00:00",
+  "prespecified_primary_comparisons": [
+    "uncalibrated versus Platt-calibrated logistic regression",
+    "nonselective prediction versus selective prediction at 80% intended coverage"
+  ],
+  "protocol_ledger_sha256": "eb960c1e24879084583ce90f043c00626f2243ce9fc79253c21dea7b31c2d899",
+  "protocol_version": "1.0.0"
+}

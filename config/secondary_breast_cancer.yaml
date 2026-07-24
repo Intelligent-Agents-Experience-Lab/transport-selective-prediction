@@ -1,0 +1,59 @@
+﻿project:
+  protocol_version: "1.0.0"
+  analysis_role: exploratory_cross_domain_extension
+
+data:
+  dataset_name: Breast Cancer Wisconsin (Original)
+  uci_id: 15
+  dataset_doi: "https://doi.org/10.24432/C5HP4Z"
+  license: "CC BY 4.0"
+  archive_url: "https://archive.ics.uci.edu/static/public/15/breast+cancer+wisconsin+original.zip"
+  archive_filename: breast_cancer_wisconsin_original.zip
+  extracted_directory: data/raw/uci_breast_cancer_wisconsin_original
+  processed_directory: data/processed/secondary_breast_cancer
+  source_filename: breast-cancer-wisconsin.data
+  chronological_groups:
+    - {group: 1, n: 367, date: "1989-01"}
+    - {group: 2, n: 70, date: "1989-10"}
+    - {group: 3, n: 31, date: "1990-02"}
+    - {group: 4, n: 17, date: "1990-04"}
+    - {group: 5, n: 48, date: "1990-08"}
+    - {group: 6, n: 49, date: "1991-01"}
+    - {group: 7, n: 31, date: "1991-06"}
+    - {group: 8, n: 86, date: "1991-11"}
+  temporal_cohorts:
+    bcw_1989_jan: [1]
+    bcw_1989oct_1990feb: [2, 3]
+    bcw_1990apr_1991jan: [4, 5, 6]
+    bcw_1991jun_nov: [7, 8]
+  predictors:
+    continuous:
+      - clump_thickness
+      - uniformity_cell_size
+      - uniformity_cell_shape
+      - marginal_adhesion
+      - single_epithelial_cell_size
+      - bare_nuclei
+      - bland_chromatin
+      - normal_nucleoli
+      - mitoses
+    categorical: []
+
+analysis:
+  seeds:
+    start: 0
+    stop: 100
+  result_set: secondary_bcw_temporal
+  feature_panel_name: bcw_original_9
+  model: logistic
+  calibration_methods: [uncalibrated, platt]
+  save_models: false
+  parallel_jobs: 4
+
+reporting:
+  table_csv: results/tables/secondary_domain_breast_cancer.csv
+  table_tex: results/tables/secondary_domain_breast_cancer.tex
+  manuscript_fragment: manuscript/secondary_domain_results.tex
+  audit_figure_pdf: results/figures/secondary_domain_breast_cancer_prevalence.pdf
+  audit_figure_png: results/figures/secondary_domain_breast_cancer_prevalence.png
+
