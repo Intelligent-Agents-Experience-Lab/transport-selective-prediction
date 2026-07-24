@@ -518,9 +518,16 @@ def _make_figures(
             axis.plot([0, 1], [0, 1], "--", color="0.4", linewidth=1)
             axis.set_xlim(0, 1)
             axis.set_ylim(0, 1)
-        grid.add_legend()
         grid.set_axis_labels("Mean predicted probability", "Observed disease fraction")
-        grid.figure.tight_layout()
+        grid.set_titles("Target cohort: {col_name}")
+        grid.add_legend(
+            title="Calibration",
+            loc="lower center",
+            bbox_to_anchor=(0.5, -0.01),
+            ncol=2,
+            frameon=False,
+        )
+        grid.figure.tight_layout(rect=(0, 0.08, 1, 1))
         grid.figure.savefig(figure_dir / "external_calibration.pdf", bbox_inches="tight")
         grid.figure.savefig(
             figure_dir / "external_calibration.png", dpi=300, bbox_inches="tight"
@@ -555,9 +562,16 @@ def _make_figures(
             sharey=False,
         )
         grid.map_dataframe(sns.lineplot, x="coverage", y="selective_risk")
-        grid.add_legend()
         grid.set_axis_labels("Coverage", "Selective risk")
-        grid.figure.tight_layout()
+        grid.set_titles("Target cohort: {col_name}")
+        grid.add_legend(
+            title="Calibration",
+            loc="lower center",
+            bbox_to_anchor=(0.5, -0.01),
+            ncol=2,
+            frameon=False,
+        )
+        grid.figure.tight_layout(rect=(0, 0.08, 1, 1))
         grid.figure.savefig(figure_dir / "risk_coverage.pdf", bbox_inches="tight")
         grid.figure.savefig(
             figure_dir / "risk_coverage.png", dpi=300, bbox_inches="tight"
@@ -992,6 +1006,4 @@ def summarize_results(config: dict[str, Any], root: Path) -> dict[str, Any]:
     }
     write_json(root / "results" / "result_lock.json", lock)
     return lock
-
-
 
