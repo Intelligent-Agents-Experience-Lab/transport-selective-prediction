@@ -635,36 +635,124 @@ def _make_figures(
         )
         plt.close(grid.figure)
 
-    figure, axis = plt.subplots(figsize=(10, 2.8))
+    figure, axis = plt.subplots(figsize=(12.8, 7.2))
+    axis.set_xlim(0, 1)
+    axis.set_ylim(0, 1)
     axis.axis("off")
-    labels = [
-        "Three source\ncohorts",
-        "Training\n60%",
-        "Calibration\n20%",
-        "Policy\n20%",
-        "Frozen external\ntarget",
-    ]
-    positions = np.linspace(0.08, 0.92, len(labels))
-    for position, label in zip(positions, labels):
+
+    def box(
+        xy: tuple[float, float],
+        text: str,
+        width: float = 0.17,
+        height: float = 0.105,
+        facecolor: str = "#eff6ff",
+        edgecolor: str = "#2563eb",
+        fontsize: int = 8,
+        weight: str = "normal",
+    ) -> None:
         axis.text(
-            position,
-            0.5,
-            label,
+            xy[0],
+            xy[1],
+            text,
             ha="center",
             va="center",
+            fontsize=fontsize,
+            fontweight=weight,
+            linespacing=1.18,
             bbox=dict(
-                boxstyle="round,pad=0.5",
-                facecolor="#dbeafe",
-                edgecolor="#1d4ed8",
+                boxstyle="round,pad=0.38,rounding_size=0.08",
+                facecolor=facecolor,
+                edgecolor=edgecolor,
+                linewidth=1.4,
             ),
         )
-    for left, right in zip(positions[:-1], positions[1:]):
+
+    def arrow(
+        start: tuple[float, float],
+        end: tuple[float, float],
+        color: str = "#334155",
+        style: str = "->",
+        rad: float = 0.0,
+    ) -> None:
         axis.annotate(
             "",
-            xy=(right - 0.07, 0.5),
-            xytext=(left + 0.07, 0.5),
-            arrowprops=dict(arrowstyle="->", color="#334155"),
+            xy=end,
+            xytext=start,
+            arrowprops=dict(
+                arrowstyle=style,
+                color=color,
+                linewidth=1.25,
+                shrinkA=7,
+                shrinkB=7,
+                connectionstyle=f"arc3,rad={rad}",
+            ),
         )
+
+    axis.text(
+        0.5,
+        0.955,
+        "Leakage-safe calibrated selective-prediction transportability study",
+        ha="center",
+        va="center",
+        fontsize=13,
+        fontweight="bold",
+        color="#0f172a",
+    )
+    axis.text(
+        0.5,
+        0.913,
+        "Core UCI Heart Disease panel: four historical cohorts; each run holds out one cohort as the untouched external target",
+        ha="center",
+        va="center",
+        fontsize=9,
+        color="#334155",
+    )
+
+    box((0.11, 0.80), "Cleveland\nHungary\nSwitzerland\nVA Long Beach", 0.19, 0.14, "#ecfeff", "#0891b2", 8, "bold")
+    box((0.34, 0.80), "Leave-one-cohort-out\ntransport loop\n4 targets x 100 seeds", 0.20, 0.13, "#f0fdf4", "#16a34a", 8, "bold")
+    box((0.58, 0.80), "Pooled source data\n3 cohorts only\nstratified by cohort x outcome", 0.22, 0.13, "#f0fdf4", "#16a34a", 8)
+    box((0.83, 0.80), "Frozen external target\nnever used for training,\ncalibration, tuning, or\nzero-shot policy selection", 0.24, 0.15, "#fff7ed", "#ea580c", 8, "bold")
+    arrow((0.20, 0.80), (0.25, 0.80))
+    arrow((0.44, 0.80), (0.47, 0.80))
+    arrow((0.69, 0.80), (0.72, 0.80))
+
+    axis.text(0.50, 0.685, "Source-only model development", ha="center", fontsize=10, fontweight="bold", color="#1e293b")
+    box((0.16, 0.60), "Training split\n60%\nfit preprocessing\nand L2 logistic model\n5-fold CV for C", 0.19, 0.15, "#dbeafe", "#1d4ed8", 8)
+    box((0.39, 0.60), "Calibration split\n20%\nfit Platt scaling\nraw vs calibrated\nprobabilities", 0.19, 0.15, "#ede9fe", "#7c3aed", 8)
+    box((0.62, 0.60), "Policy split\n20%\nselect thresholds\ncoverage: 70/80/90%\nrisk: 5/10/15%", 0.21, 0.15, "#fef3c7", "#d97706", 8)
+    box((0.85, 0.60), "Locked pipeline\nmodel + calibrator\n+ abstention policy\ncarried to target once", 0.20, 0.15, "#fee2e2", "#dc2626", 8, "bold")
+    arrow((0.25, 0.60), (0.30, 0.60))
+    arrow((0.48, 0.60), (0.52, 0.60))
+    arrow((0.72, 0.60), (0.76, 0.60))
+    arrow((0.83, 0.73), (0.85, 0.68), "#ea580c", rad=-0.15)
+
+    axis.text(0.50, 0.455, "Locked evaluation and prespecified extensions", ha="center", fontsize=10, fontweight="bold", color="#1e293b")
+    box((0.18, 0.37), "Zero-shot external\nevaluation\nAUROC, AUPRC, Brier,\nlog loss, ECE, AURC", 0.22, 0.15, "#f8fafc", "#475569", 8)
+    box((0.43, 0.37), "Selective prediction\ncoverage, risk,\nfalse-negative risk,\npolicy-failure rates", 0.22, 0.15, "#f8fafc", "#475569", 8)
+    box((0.68, 0.37), "Paired uncertainty\n2,000 stratified\nbootstrap draws\nequal-cohort macro mean", 0.22, 0.15, "#f8fafc", "#475569", 8)
+    box((0.89, 0.37), "Patient-level records\npreserved before\naggregation for tables,\nfigures, and checksums", 0.19, 0.15, "#f8fafc", "#475569", 8)
+    arrow((0.85, 0.53), (0.18, 0.45), "#dc2626", rad=0.13)
+    arrow((0.29, 0.37), (0.32, 0.37))
+    arrow((0.54, 0.37), (0.57, 0.37))
+    arrow((0.79, 0.37), (0.81, 0.37))
+
+    box((0.20, 0.16), "Simulated target adaptation\n10%, 20%, 40% labelled target data\nrefit calibrator, threshold, or both\nevaluate on held-out target remainder", 0.28, 0.16, "#ecfdf5", "#059669", 8)
+    box((0.52, 0.16), "Post-lock robustness\nextended panel, isotonic calibration,\ndirected transfers, random forest,\ngradient boosting, split sensitivity", 0.30, 0.16, "#fdf2f8", "#db2777", 8)
+    box((0.83, 0.16), "Secondary disease domain\nUCI Breast Cancer Wisconsin (Original)\nfour temporal blocks; same zero-shot\npolicy-transport questions", 0.28, 0.16, "#eef2ff", "#4f46e5", 8)
+    arrow((0.18, 0.29), (0.20, 0.24), "#059669")
+    arrow((0.50, 0.29), (0.52, 0.24), "#db2777")
+    arrow((0.71, 0.29), (0.83, 0.24), "#4f46e5", rad=-0.15)
+
+    axis.text(
+        0.5,
+        0.035,
+        "All preprocessing, tuning, calibration, and zero-shot policy selection are fitted only on source partitions; target outcomes enter only locked evaluation or the labelled adaptation simulation.",
+        ha="center",
+        va="center",
+        fontsize=8.2,
+        color="#475569",
+    )
+
     figure.tight_layout()
     figure.savefig(figure_dir / "study_workflow.pdf", bbox_inches="tight")
     figure.savefig(figure_dir / "study_workflow.png", dpi=300, bbox_inches="tight")
@@ -904,5 +992,6 @@ def summarize_results(config: dict[str, Any], root: Path) -> dict[str, Any]:
     }
     write_json(root / "results" / "result_lock.json", lock)
     return lock
+
 
 
